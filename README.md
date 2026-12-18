@@ -1,15 +1,11 @@
 # Aryan Bisht — Portfolio
 
-This is my developer portfolio showcasing selected projects, skills, and experiences.
+Personal portfolio site: AI engineering experience, projects with screenshots, publications and contact details.
 
-## Tech Stack
-JavaScript • Python • React • Node.js • MongoDB • Flask • TensorFlow • OCI • AWS • Azure
+Plain HTML, CSS and JavaScript with no build step.
 
-## Projects
-- Dairy Gradation System – ML-based quality grading (Flask + TensorFlow)
-- MERN Shopping Cart – E-commerce app with performance improvements
-- UI/UX + Branding – 30+ projects for startups
+```bash
+python3 -m http.server 4173
+```
 
-## Contact
-📧 bisht.aryannn@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/aryanbisht)
+Then open http://localhost:4173.
